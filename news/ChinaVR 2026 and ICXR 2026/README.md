@@ -1,0 +1,21 @@
+# Research Group Attends ChinaVR 2026 and ICXR 2026
+
+From November 6 to 8, 2026, the 26th China Virtual Reality Conference (ChinaVR 2026) was held at Langham Place, Guangzhou, China. Under the theme “Mutual Empowerment of Virtual Reality and Artificial Intelligence,” ChinaVR 2026 featured a wide range of academic activities, including eight keynote talks, 14 thematic forums, paper presentations, and technology demonstrations. Topics included multimodal foundation models, 3D vision, spatial computing, world models, embodied intelligence, and digital twins. The conference brought together more than 1,000 participants from universities, research institutes, and industry to exchange ideas, discuss emerging technologies, and explore future research directions. The 3rd CCF International Conference on Extended Reality (ICXR 2026), themed “Beyond Reality, Into the Bay,” was held at the same venue from November 5 to 6.
+
+<p align="center">
+  <img src="https://github.com/FVL2020/fvl.github.com/blob/master/news_photos/ChinaVR%202026%20and%20ICXR%202026/1.png" />
+</p>
+<p align="center"><em>Fig. 1. ICXR 2026 backdrop at the conference venue</em></p>
+
+<p align="center">
+  <img src="https://github.com/FVL2020/fvl.github.com/blob/master/news_photos/ChinaVR%202026%20and%20ICXR%202026/2.jpg" alt="ChinaVR 2026 banner showing the conference theme, dates, and host city" />
+</p>
+<p align="center"><em>Fig. 2. Promotional banner of ChinaVR 2026</em></p>
+
+Prof. Zhi Jin and two master’s students from our research group attended ChinaVR 2026 and ICXR 2026. Through keynote talks, thematic forums, and paper sessions, they gained a deeper understanding of recent advances and emerging trends in virtual reality and artificial intelligence. In particular, talks on world models and embodied intelligence highlighted a shift in vision research from static spatial representation toward dynamic world modeling and physical interaction.
+
+With recent advances in 3D vision and generative artificial intelligence, scene representations are expanding from static 3D models of geometry and visual appearance toward four-dimensional (4D) spatiotemporal representations. Introducing the temporal dimension not only extends the scope of scene representation but also places new demands on modeling: beyond multi-view geometric consistency, dynamic scenes should exhibit temporally coherent and physically plausible changes. Because object motion, deformation, and interactions are governed by underlying physical laws, fitting visual appearance and observed motion alone cannot guarantee reliable predictions beyond the observed time window or under novel interaction conditions. As research extends from dynamic reconstruction toward future-state prediction and physical interaction, learning the physical properties and dynamics that govern such changes is becoming an important problem in dynamic world modeling. This trend highlights the growing connection between dynamic 3D reconstruction and world models.
+
+Beyond representing spatial structures and temporal evolution, world models seek to learn the dynamics of the environment from temporal observations and interaction data, so as to predict future states conditioned on actions and support planning and decision-making for embodied agents. In this context, artificial intelligence offers new approaches to physically plausible 4D scene reconstruction and generation, while virtual reality provides controllable interactive environments for learning, validating, and applying physics-aware models. This mutual empowerment opens up new avenues of research that go beyond reconstructing the observable world toward learning the mechanisms underlying its evolution.
+
+The two conferences helped members of our research group recognize that the transition from 3D spatial reconstruction to 4D spatiotemporal modeling is more than an increase in dimensionality: it provides a richer representational foundation for learning the dynamics of the physical world and enabling physical interaction. The experience also broadened their academic horizons, deepened their understanding of the convergence of computer vision, computer graphics, and artificial intelligence, and provided new perspectives for future research in 3D vision, world models, and spatial intelligence.
